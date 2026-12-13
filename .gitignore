@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# секреты и локальные данные
+.env
+.env.*
+!.env.example
+
+stages/
+
+# инструменты
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ОС
+.DS_Store
+Thumbs.db
