@@ -2,7 +2,13 @@
 COMPOSE := docker compose
 
 help:            ## Показать список команд
-	@grep -E '^[a-zA-Z_-]+:.*?## .*$$' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-12s %s\n", $$1, $$2}'
+	@echo Available commands:
+	@echo   up     - start environment
+	@echo   down   - stop (keep data)
+	@echo   reset  - stop and delete data
+	@echo   ps     - container status
+	@echo   logs   - logs
+	@echo   psql   - PostgreSQL console
 
 up:              ## Поднять окружение
 	$(COMPOSE) up -d

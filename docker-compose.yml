@@ -1,6 +1,6 @@
 name: parallax
 
-services: 
+services:
   traefik:
     image: traefik:v3.5
     command:
