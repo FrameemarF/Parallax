@@ -17,6 +17,7 @@ stages/
 .ruff_cache/
 .coverage
 htmlcov/
+.vscode/
 
 # ОС
 .DS_Store

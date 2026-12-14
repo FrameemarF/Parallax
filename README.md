@@ -13,7 +13,7 @@ MVP в разработке. Этапы и критерии приёмки — �
 
 | Этап | Что | Статус |
 |---|---|---|
-| M0 | Фундамент: compose, Traefik, PostgreSQL | ⬜ |
+| M0 | Фундамент: compose, Traefik, PostgreSQL | ✅ |
 | M1 | `shared/` + сервис `auth` | ⬜ |
 | M2 | Сервис `predictions` (стаб модели) | ⬜ |
 | M3 | Реальная модель, метрики, e2e | ⬜ |
@@ -46,6 +46,11 @@ PyTorch (CPU) · Traefik v3 · Docker Compose · uv · ruff · mypy · pytest
 ```bash
 cp .env.example .env        # вписать секреты
 make up                     # поднять окружение
+```
+
+> Актуальные команды появятся после этапа M1.
+
+```bash
 make migrate                # применить миграции
 make test                   # тесты
 make lint                   # ruff + mypy
