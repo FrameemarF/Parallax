@@ -46,6 +46,11 @@ PyTorch (CPU) · Traefik v3 · Docker Compose · uv · ruff · mypy · pytest
 ```bash
 cp .env.example .env        # вписать секреты
 make up                     # поднять окружение
+```
+
+> Актуальные команды появятся после этапа M1.
+
+```bash
 make migrate                # применить миграции
 make test                   # тесты
 make lint                   # ruff + mypy
