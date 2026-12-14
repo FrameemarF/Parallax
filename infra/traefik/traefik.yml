@@ -1,0 +1,25 @@
+# /ping — эндпоинт здоровья Traefik (используется в healthcheck)
+ping: true
+
+# Точки входа: куда Traefik слушает
+entryPoints:
+  web:
+    address: ":80"      # трафик приложения
+  traefik:
+    address: ":8080"    # dashboard + ping
+
+api:
+  dashboard: true
+  insecure: true        # dashboard без авторизации! ТОЛЬКО локально, в prod убрать
+
+# Откуда брать маршруты — из Docker
+providers:
+  docker:
+    endpoint: "unix:///var/run/docker.sock"
+    exposedByDefault: false            # сервис виден Traefik только с traefik.enable=true
+    network: parallax                  # по какой сети ходить в контейнеры
+
+log:
+  level: INFO
+
+accessLog: {}                          # лог HTTP-запросов, полезен для отладки роутинга
